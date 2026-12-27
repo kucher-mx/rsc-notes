@@ -1,0 +1,75 @@
+.note-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+
+  & li + li {
+    margin-top: 5px;
+  }
+
+  & button {
+    display: block;
+    width: 100%;
+    padding: 17px 16px;
+    text-align: left;
+    background: transparent;
+    border: 0;
+    border-radius: var(--radius);
+
+    &:hover {
+      background: var(--color-line);
+    }
+
+    &[aria-current='true'] {
+      background: var(--color-highlight);
+
+      & strong,
+      & time {
+        color: var(--color-accent);
+      }
+    }
+  }
+
+  & strong,
+  & span {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  & strong {
+    font-size: 16px;
+    font-weight: 620;
+  }
+
+  & span {
+    margin-top: 5px;
+    color: var(--color-muted);
+    font-size: 13px;
+  }
+
+  & time {
+    padding-right: 10px;
+    font-weight: 550;
+  }
+
+  @media (width <= 760px) {
+    display: flex;
+    gap: 6px;
+
+    & li + li {
+      margin: 0;
+    }
+    & button {
+      padding: 10px 12px;
+    }
+    & strong {
+      font-size: 14px;
+    }
+    & span {
+      display: none;
+    }
+  }
+}

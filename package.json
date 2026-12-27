@@ -1,0 +1,26 @@
+{
+  "name": "rsc-notes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:server": "NODE_ENV=development node scripts/dev-server.mjs",
+    "build": "rsbuild build",
+    "start:server": "node scripts/start-server.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@rsbuild/core": "2.3.10",
+    "@rsbuild/plugin-react": "2.1.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "oxfmt": "^0.84.0",
+    "typescript": "7.1.2"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0",
+    "wouter": "3.13.0"
+  }
+}

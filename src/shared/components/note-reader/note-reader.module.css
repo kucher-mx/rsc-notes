@@ -1,0 +1,83 @@
+.note-reader {
+  max-width: 740px;
+  margin-inline: auto;
+  padding-block: clamp(36px, 8vh, 96px) 64px;
+  overflow-wrap: anywhere;
+
+  & > h2 {
+    margin: 0;
+    font: bold clamp(32px, 3.7vw, 54px)/1.1 var(--font-heading);
+    letter-spacing: -0.035em;
+  }
+
+  & time {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-block: 16px 26px;
+    font-size: 14px;
+    color: var(--color-muted);
+  }
+}
+
+.markdown {
+  border-top: 1px solid var(--color-line);
+  font-size: 17px;
+  line-height: 1.75;
+
+  & > p:first-child {
+    margin-top: 26px;
+    font-size: 1.1em;
+  }
+
+  & h2 {
+    margin: 1.3em 0 0.5em;
+    font: bold 1.65em/1.2 var(--font-heading);
+  }
+
+  & ul,
+  & ol {
+    padding-left: 1.4em;
+  }
+  & li + li {
+    margin-top: 8px;
+  }
+  & li::marker {
+    color: var(--color-accent);
+  }
+
+  & code {
+    font:
+      0.88em/1.65 ui-monospace,
+      monospace;
+  }
+
+  & :not(pre) > code {
+    padding: 2px 5px;
+    background: var(--color-highlight);
+    border-radius: 4px;
+    color: var(--color-accent);
+  }
+
+  & pre {
+    white-space: var(--code-white-space, pre);
+    margin-block: 24px;
+    padding: 20px 22px;
+    border-radius: var(--radius);
+    background: #242825;
+    color: #f1eddc;
+    overflow: auto;
+    line-height: 1.5;
+  }
+
+  & blockquote {
+    margin: 28px 0 0;
+    border-left: 3px solid var(--color-accent);
+    padding-left: 18px;
+    color: var(--color-muted);
+  }
+
+  @media (width <= 760px) {
+    font-size: 16px;
+  }
+}
